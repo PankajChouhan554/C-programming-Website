@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 4</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Assignment 4</h1>
+    <h3>Q27) WAP to input a number from user and print number is palindrome or not using while loop</h3>
+    <h2>Code</h2>
+    <pre>#include&lt;stdio.h&gt;
+void main()
+{
+    int N, temp, rev = 0;
+    printf("Palindrome Number Checker -- \n\n");
+    printf("Enter a Number -- ");
+    scanf("%d",&amp;N);
+    temp = N;
+    while (N &gt; 0){
+      rev = rev * 10 + (N % 10);
+      N = N / 10;
+    }
+    if ( temp == rev){
+        printf("Number %d is a Palindrome Number\n\n", temp);
+    }
+    else{
+        printf("Number %d is NOT a Palindrome Number\n\n", temp);
+    }
+}</pre>
+    <h2>Output</h2>
+    <pre class="output">Palindrome Number Checker -- 
+
+Enter a Number -- 6789876
+Number 6789876 is a Palindrome Number</pre>
+    <pre class="output">Palindrome Number Checker -- 
+
+Enter a Number -- 12345
+Number 12345 is NOT a Palindrome Number</pre>
+</body>
+</html>

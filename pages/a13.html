@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 13</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Assignment 13</h1>
+    <h3>Q42) WAP to input 10 unique elements from user and print all prime elements available in array. Validate, if any repeated element from user it’s not accepted by array.</h3>
+    <h2>Code</h2>
+    <pre>#include&lt;stdio.h&gt;
+void main()
+{
+    int arr[10], N = 10, i, j, k;
+    printf("Enter Unique Array Element -- \n");
+    for(i = 0 ; i &lt; N ; i++){
+        printf("Enter Element [ %d ] -- ", i);
+        scanf("%d", &amp;arr[i]);
+        for(j=0 ; j&lt;i ; j++){
+            if(arr[i]==arr[j]){
+                system("cls");
+                printf("Enter Unique Array Element -- \n");
+                for(k=0 ; k&lt;i ; k++){
+                    printf("Enter Element [ %d ] -- %d\n",k,arr[k]);
+                }
+                i--;
+            }
+        }
+    }
+    printf("Unique Array Element are -- \n\n");
+    for(i=0 ; i&lt;N ; i++){
+        printf("%d ",arr[i]);
+    }
+    printf("\n\nPrime Array Element are -- \n\n");
+    for(i=0 ; i&lt;N ; i++){
+        for(j=2, k=0; j &lt;= arr[i] ; j++){
+            if(arr[i] % j==0){
+                k++;
+            }
+        }
+        if(k==1)
+            printf("%d ", arr[i]);
+    }
+}</pre>
+    <h2>Output</h2>
+    <pre class="output">Enter Unique Array Element -- 
+Enter Element [ 0 ] -- 1
+Enter Element [ 1 ] -- 2
+Enter Element [ 2 ] -- 3
+Enter Element [ 3 ] -- 4
+Enter Element [ 4 ] -- 6
+Enter Element [ 5 ] -- 7
+Enter Element [ 6 ] -- 8
+Enter Element [ 7 ] -- 11
+Enter Element [ 8 ] -- 14
+Enter Element [ 9 ] -- 13
+Unique Array Element are -- 
+
+1 2 3 4 6 7 8 11 14 13 
+
+Prime Array Element are -- 
+
+2 3 7 11 13 </pre>
+</body>
+</html>

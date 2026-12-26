@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 17</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Assignment 17</h1>
+    <h3>Q48) WAP to input 3X3 matrix from user and print sum of all column element.</h3>
+    <h2>Code</h2>
+    <pre>#include&lt;stdio.h&gt;
+void main()
+{
+    int arr[3] [3] ,out[3];
+    int i, j, sum=0;
+    printf("enter matrix element--\n");
+    for(i=0 ; i&lt;3 ; i++){
+        for(j=0 ; j&lt;3; j++){
+               scanf("%d",&amp;arr[i][j]);
+        }
+    }
+    printf("Matrix with sum of column Elements\n\n");
+    for(i=0 ; i&lt;3 ; i++){
+        for(j=0 ,sum =0 ; j&lt;3; j++){
+            printf("%d ",arr[i][j]);
+            sum = sum + arr[j][i];
+    }
+        out[i] = sum;
+        printf("\n");
+    }
+        printf("--------------\n");
+        printf("%d %d %d",out[0], out[1],out[2]);
+
+}</pre>
+    <h2>Output</h2>
+    <pre class="output">enter matrix element--
+7
+2
+3
+4
+5
+2
+6
+7
+8
+Matrix with sum of column Elements
+
+7 2 3 
+4 5 2 
+6 7 8 
+--------------
+17 14 13</pre>
+</body>
+</html>

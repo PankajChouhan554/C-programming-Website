@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 18</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Assignment 18</h1>
+    <h3>Q54) WAP to input a String from user and print it in the following pattern. (Example: Input Data – DOG, Output – D, DO, DOG, O, OG, G).</h3>
+    <h2>Code</h2>
+    <pre>#include&lt;stdio.h&gt;
+
+#include&lt;string.h&gt;
+
+void main()
+
+{
+
+    char c[10],t[10];
+
+    int i,j,k;
+
+    printf("Enter a string --");
+
+    gets(c);
+
+    printf("\n\nseries of string is --\n\n");
+
+    for(i = 0; c[i]!='\0' ; i++){
+
+    for( j =i , k=0; c[j]!='\0';j++){
+
+       t[k++] = c[j];
+
+       t[k]='\0';
+
+       printf("%s ",t);
+
+       }
+    }
+
+}</pre>
+    <h2>Output</h2>
+    <pre class="output">Enter a string --Pankaj
+
+
+series of string is --
+
+P Pa Pan Pank Panka Pankaj a an ank anka ankaj n nk nka nkaj k ka kaj a aj j </pre>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 20</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Assignment 20</h1>
+    <h3>Q62) WAP to input a limit from user and print Fibonacci Series.</h3>
+    <h2>Code</h2>
+    <pre>#include&lt;stdio.h&gt;
+void main()
+{
+    int N, i, a=0, b=1, c;
+    printf("Enter a Limit -- ");
+    scanf("%d", &amp;N);
+    printf("Fibonacci Series is ---\n\n");
+    for(i=0 ; i&lt;=N ; i++){
+        if(i&lt;=1)
+            printf("%d ",i);
+        else{
+            c=a+b;
+            printf("%d ",c);
+            a=b;
+            b=c;
+        }
+    }
+}</pre>
+    <h2>Output</h2>
+    <pre class="output">Enter a Limit -- 6
+Fibonacci Series is ---
+
+0 1 1 2 3 5 8 </pre>
+</body>
+</html>

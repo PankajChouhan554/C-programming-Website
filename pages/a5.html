@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 5</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Assignment 5</h1>
+    <h3>Q28) WAP to input a number from user and check number is prime of not using while loop.</h3>
+    <h2>Code</h2>
+    <pre>#include&lt;stdio.h&gt;
+void main()
+{
+    int N, i=2, c=0;
+    printf("Enter a Number - ");
+    scanf("%d", &amp;N);
+    while(i&lt;=N){
+        if(N%i==0)
+           c++;
+        i++;
+    }
+    if(c==1)
+        printf("Number %d is a Prime Number.\n",N);
+    else
+        printf("Number %d is Not a Prime Number.\n",N);
+}</pre>
+    <h2>Output</h2>
+    <pre class="output">Enter a Number - 5
+Number 5 is a Prime Number.</pre>
+    <pre class="output">Enter a Number - 12
+Number 12 is Not a Prime Number.</pre>
+</body>
+</html>

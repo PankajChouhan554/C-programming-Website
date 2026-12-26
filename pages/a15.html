@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 15</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Assignment 15</h1>
+    <h3>Q51) WAP to declare two 3X3 matrix and input dimensions by user and then check it, if dimensions are correct then multiply it else print error message.</h3>
+    <h2>Code</h2>
+    <pre>#include &lt;stdio.h&gt;
+int main()
+{
+    int A[3][3],B[3][3],C[3][3];
+    int R1, R2, C1, C2, i, j, k;
+    printf("Enter rows and columns \n");
+    printf("Enter first matrix rows and columns \n");
+    printf("Enter Row size \n");
+    scanf("%d",&amp;R1);
+    printf("Column size--\n");
+    scanf("%d",&amp;C1);
+
+    printf("Enter rows and columns \n");
+    printf("Enter first matrix rows and columns \n");
+    printf("Enter Row size \n");
+    scanf("%d",&amp;R2);
+    printf("Column size--\n");
+    scanf("%d",&amp;C2);
+
+    if (C1==R2)
+    {
+        printf("Enter first matrix elements --\n");
+        for(i=0;i&lt;R1;i++){
+            for(j=0;j&lt;C1;j++){
+
+                scanf("%d",&amp;A[i][j]);
+            }
+        }
+        printf("Enter second matrix elements --\n");
+for(i=0;i&lt;R2;i++){
+    for(j=0;j&lt;C2;j++){
+
+        scanf("%d",&amp;B[i][j]);
+    }
+}
+printf("First and second matrix elements are--");
+printf("First matrix elements are--\n");
+for(i=0;i&lt;R1;i++){
+        for(j=0;j&lt;C1;j++){
+        printf("%d ",A[i][j]);
+    }
+
+}
+printf("Second matrix elements are--\n");
+for(i=0;i&lt;R2;i++){
+        for(j=0;j&lt;C2;j++){
+        printf("%d ",B[i][j]);
+    }
+
+}
+printf("\n\nAfter Multiplication--\n\n");
+for(i=0;i&lt;R1;i++){
+    for(j=0;j&lt;C2;j++){
+        C[i][j]=0;
+        for(k=0;k&lt;C1;k++){
+            C[i][j]=C[i][j]+(A[i][k]*B[k][j]);
+
+        }
+                printf("%d ",C[i][j]);
+
+            }
+            printf("\n");
+
+        }
+
+    }
+
+    else {
+        printf("\n\nWrong Rows and Columns....Please Enter Correct rows and columns");
+    }
+    return 0;
+}</pre>
+    <h2>Output</h2>
+    <pre class="output">Enter rows and columns 
+Enter first matrix rows and columns 
+Enter Row size 
+2
+Column size--
+3
+Enter rows and columns 
+Enter first matrix rows and columns 
+Enter Row size 
+1
+Column size--
+2
+
+
+Wrong Rows and Columns....Please Enter Correct rows and columns</pre>
+    <pre class="output">Enter rows and columns 
+Enter first matrix rows and columns 
+Enter Row size 
+3
+Column size--
+3
+Enter rows and columns 
+Enter first matrix rows and columns 
+Enter Row size 
+3
+Column size--
+3
+Enter first matrix elements --
+1
+2
+3
+4
+5
+6
+7
+8
+9
+Enter second matrix elements --
+1
+2
+3
+4
+5
+6
+7
+8
+9
+First and second matrix elements are--First matrix elements are--
+1 2 3 4 5 6 7 8 9 Second matrix elements are--
+1 2 3 4 5 6 7 8 9 
+
+After Multiplication--
+
+30 36 42 
+66 81 96 
+102 126 150 </pre>
+</body>
+</html>

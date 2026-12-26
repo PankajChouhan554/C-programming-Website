@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 8</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Assignment 8</h1>
+    <h3>Q34) WAP to input a number from user and print its binary number.</h3>
+    <h2>Code</h2>
+    <pre>#include&lt;stdio.h&gt;
+#include&lt;string.h&gt;
+void main()
+{
+    int N, i, t;
+    char out[33];
+    printf("Enter a Number to find Binary -- ");
+    scanf("%d",&amp;N);
+    t = N;
+    printf("Value of N is -- %d\n\n",N);
+    for(i = 0; N &gt; 0; (N = N / 2), i++){
+    out[i] = 48+(N%2);
+    }
+    out[i]= '\0';
+    strrev(out);
+    printf("Binary of %d is -- %s", t, out);
+}</pre>
+    <h2>Output</h2>
+    <pre class="output">Enter a Number to find Binary -- 45
+Value of N is -- 45
+
+Binary of 45 is -- 101101</pre>
+</body>
+</html>

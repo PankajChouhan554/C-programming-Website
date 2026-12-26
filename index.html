@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C Programming Projects</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            color: #242a33;
+            background: #f5f2eb;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            padding: 18px max(24px, calc((100% - 1080px) / 2));
+            background: #fff;
+            border-bottom: 1px solid #e8e3d9;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #242a33;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .brand-mark {
+            display: grid;
+            width: 38px;
+            height: 38px;
+            place-items: center;
+            color: #fff;
+            background: #c2613c;
+            border-radius: 8px;
+            font-size: 22px;
+        }
+
+        .author {
+            color: #626873;
+            font-size: 14px;
+        }
+
+        main {
+            width: min(100% - 40px, 1080px);
+            margin: 64px auto;
+        }
+
+        .intro {
+            max-width: 650px;
+            margin-bottom: 32px;
+        }
+
+        .eyebrow {
+            margin: 0 0 12px;
+            color: #a64e2e;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(32px, 5vw, 48px);
+            line-height: 1.1;
+        }
+
+        .intro p:last-child {
+            max-width: 540px;
+            margin: 16px 0 0;
+            color: #626873;
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 16px;
+        }
+
+        .project-card {
+            display: flex;
+            min-height: 220px;
+            flex-direction: column;
+            align-items: flex-start;
+            padding: 24px;
+            color: inherit;
+            background: #fff;
+            border: 1px solid #e8e3d9;
+            border-radius: 10px;
+            text-decoration: none;
+        }
+
+        .project-number {
+            color: #a64e2e;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .project-card h2 {
+            margin: 28px 0 8px;
+            font-size: 21px;
+        }
+
+        .project-card p {
+            margin: 0;
+            color: #626873;
+            line-height: 1.5;
+        }
+
+        .project-link {
+            margin-top: auto;
+            padding-top: 20px;
+            color: #a64e2e;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        footer {
+            padding: 20px;
+            color: #626873;
+            border-top: 1px solid #e8e3d9;
+            text-align: center;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">C</span>
+            <span>C Programming</span>
+        </a>
+        <span class="author">Projects by Pankaj Singh Chouhan</span>
+    </header>
+    <main>
+        <section class="intro" aria-labelledby="page-title">
+            <p class="eyebrow">Learning projects</p>
+            <h1 id="page-title">Explore C programming</h1>
+            <p>Choose an assignment or open one of the programming projects below.</p>
+        </section>
+        <section class="project-grid" aria-label="Projects">
+            <a class="project-card" href="assignments.html">
+                <span class="project-number">01 / PRACTICE</span>
+                <h2>Assignments</h2>
+                <p>Browse the collection of C programming assignments.</p>
+                <span class="project-link">View assignments</span>
+            </a>
+            <a class="project-card" href="pages/student.html">
+                <span class="project-number">02 / PROJECT</span>
+                <h2>Student Management System</h2>
+                <p>Open the student management project.</p>
+                <span class="project-link">Open project</span>
+            </a>
+            <a class="project-card" href="pages/converter.html">
+                <span class="project-number">03 / TOOL</span>
+                <h2>Number System Converter</h2>
+                <p>Convert values between number systems.</p>
+                <span class="project-link">Open converter</span>
+            </a>
+        </section>
+    </main>
+    <footer>C Programming Projects</footer>
+</body>
+</html>

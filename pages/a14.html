@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 14</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Assignment 14</h1>
+    <h3>Q43) WAP to input a number from user and print it into the following series. (Input – 124, Output: 1, 12, 124, 2, 24, 4)</h3>
+    <h2>Code</h2>
+    <pre>#include&lt;stdio.h&gt;
+#include&lt;stdlib.h&gt;
+#include&lt;string.h&gt;
+void main()
+{
+    int n,i,j,k;
+    char c[10],t[10];
+    printf("Enter a number--");
+    scanf("%d",&amp;n);
+    int l=strlen(itoa(n,t,10));
+    for (i=0;i&lt;l;i++){
+        for(j=i,k=0;j&lt;l;j++){
+            c[k++]=t[j];
+            c[k]='\0';
+            printf("%s ",c);
+        }
+    }
+}</pre>
+    <h2>Output</h2>
+    <pre class="output">Enter a number--124
+1 12 124 2 24 4 </pre>
+</body>
+</html>

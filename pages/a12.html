@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 12</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Assignment 12</h1>
+    <h3>Q41) WAP to input 10 elements from user and sort it in ascending order and print it using Selection Sort &amp; bubble sort. (Choose sorting option from user)</h3>
+    <h2>Code</h2>
+    <pre>#include&lt;stdio.h&gt;
+#include&lt;conio.h&gt;
+#include&lt;stdlib.h&gt;
+void selectionsort();
+void bubblesort();
+int main()
+{
+char c;
+system("cls");
+printf("1.Selection Sort..\n");
+printf("2.Bubble Sort..\n");
+printf("3.Exit\n");
+c = getch();
+if(c == '1'){
+selectionsort();
+}
+else if(c == '2'){
+bubblesort();
+}
+else if(c == '3'){
+exit(0);
+}
+printf("\nDo you wish to continue? Press 1, else any other key..\n");
+c = getch();
+if(c == '1'){
+main();
+}
+}
+void selectionsort(){
+int arr[10];
+int N=10,i,j,t;
+printf("Enter 10 elements:\n");
+for(i=0;i&lt;N;i++){
+scanf("%d",&amp;arr[i]);
+}
+printf("Array Elements\n");
+for(i=0;i&lt;N;i++){
+printf("%d",arr[i]);
+}
+for(i=0;i&lt;N;i++)
+{
+for(j=i+1;j&lt;N;j++){
+if(arr[i]&gt;arr[j]){
+t=arr[i];
+arr[i]=arr[j];
+arr[j]=t;
+}
+}
+}
+printf("\n Sorted Array\n");
+for (i=0;i&lt;N;i++){
+printf("%d ",arr[i]);
+}
+}
+void bubblesort(){
+int arr[10];
+int N=10,i,j,t;
+printf("Enter 10 elements:\n");
+for(i=0;i&lt;N;i++){
+scanf("%d",&amp;arr[i]);
+}
+printf("Array Elements\n");
+for(i=0;i&lt;N;i++){
+printf("%d ",arr[i]);
+}
+for(i=0;i&lt;N;i++)
+{
+for(j=0;j&lt;N-1-i;j++){
+if(arr[j]&gt;arr[j+1]){
+t=arr[j];
+arr[j]=arr[j+1];
+arr[j+1]=t;
+}
+}
+}
+printf("\nSorted Array\n");
+for (i=0;i&lt;N;i++){
+printf("%d ",arr[i]);
+}
+}</pre>
+    <h2>Output</h2>
+    <pre class="output">1.Selection Sort..
+2.Bubble Sort..
+3.Exit
+Enter 10 elements:
+1
+6
+4
+5
+8
+9
+12
+14
+15
+16
+Array Elements
+16458912141516
+ Sorted Array
+1 4 5 6 8 9 12 14 15 16 
+Do you wish to continue? Press 1, else any other key..</pre>
+    <pre class="output">1.Selection Sort..
+2.Bubble Sort..
+3.Exit
+Enter 10 elements:
+2
+4
+5
+7
+34
+5
+6
+32
+568
+34
+Array Elements
+2 4 5 7 34 5 6 32 568 34 
+Sorted Array
+2 4 5 5 6 7 32 34 34 568 
+Do you wish to continue? Press 1, else any other key..</pre>
+</body>
+</html>

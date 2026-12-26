@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 11</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Assignment 11</h1>
+    <h3>Q38) WAP to input 10 elements from user and search an element that is given by user and print it.</h3>
+    <h2>Code</h2>
+    <pre>#include&lt;stdio.h&gt;
+#include&lt;stdlib.h&gt;
+#include&lt;string.h&gt;
+void main()
+{
+    int arr[11] = {1,2,3,4,5,6,7,8,9,10};
+    int i, j, DATA, POS, N =10;
+    printf("Array Elements are -- \n\n");
+    for(i=0 ; i&lt;N ; i++){
+        printf("%d ",arr[i]);
+    }
+    printf("\n\nEnter New Element Data -- ");
+    scanf("%d",&amp;DATA);
+    printf("\nEnter Position To Insert New Element -- ");
+    scanf("%d",&amp;POS);
+    for(i=N ; i&gt;POS ; i--){
+        arr[i] = arr[i-1];
+    }
+    arr[POS] = DATA;
+    N = N+1;
+    printf("\nAfter Insert New Element, Array Elements --\n\n");
+    for(i=0 ; i&lt;N ; i++){
+        printf("%d ",arr[i]);
+    }
+}</pre>
+    <h2>Output</h2>
+    <pre class="output">Array Elements are -- 
+
+1 2 3 4 5 6 7 8 9 10 
+
+Enter New Element Data -- 20
+
+Enter Position To Insert New Element -- 2
+
+After Insert New Element, Array Elements --
+
+1 2 20 3 4 5 6 7 8 9 10 </pre>
+</body>
+</html>

@@ -1,0 +1,44 @@
+body {
+    font-family: Calibri, Arial, sans-serif;
+    padding: 20px 30px;
+}
+h1 {
+    color: navy;
+    margin-bottom: 10px;
+}
+h2 {
+    color: navy;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+pre {
+    border: 1px solid black;
+    padding: 15px;
+    overflow-x: auto;
+    font-size: 15px;
+}
+img {
+    display: block;
+    max-width: 100%;
+    margin-top: 12px;
+}
+.home {
+    text-align: center;
+    font-size: 20px;
+}
+.home img {
+    margin: auto;
+}
+.home p {
+    margin-top: 20px;
+}
+.output {
+    background-color: black;
+    color: white;
+    margin-top: 12px;
+}
+.output {
+    background-color: black;
+    color: white;
+    margin-top: 12px;
+}

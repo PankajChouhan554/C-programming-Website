@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 7</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Assignment 7</h1>
+    <h3>Q32) WAP to print following Pattern:</h3>
+    <img src="../images/pattern.png" alt="pattern">
+    <h2>Code</h2>
+    <pre>#include&lt;stdio.h&gt;
+void main()
+{
+    int N, i, j, X = 1, S;
+    printf("Enter a Limit -- ");
+    scanf("%d",&amp;N);
+    S = N;
+    printf("\nDiamond Pattern -- \n\n");
+    for(i=1 ; i&lt;= N+N-1 ; i++){
+        for(j=1 ; j&lt;=S ; j++)
+            printf(" ");
+        for(j=1 ; j&lt;=X ; j++){
+            printf("X ");
+        }
+        X = (i &lt; N)?++X :--X;
+        S = (i &lt; N)?--S :++S;
+        printf("\n");
+    }
+}</pre>
+    <h2>Output</h2>
+    <pre class="output">Enter a Limit -- 7
+
+Diamond Pattern -- 
+
+       X 
+      X X 
+     X X X 
+    X X X X 
+   X X X X X 
+  X X X X X X 
+ X X X X X X X 
+  X X X X X X 
+   X X X X X 
+    X X X X 
+     X X X 
+      X X 
+       X </pre>
+</body>
+</html>

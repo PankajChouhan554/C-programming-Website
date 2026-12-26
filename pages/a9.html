@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 9</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Assignment 9</h1>
+    <h3>Q35) WAP to input 10 array elements from user and find first and second maximum numbers.</h3>
+    <h2>Code</h2>
+    <pre>#include&lt;stdio.h&gt;
+void main()
+{
+    int arr[] = {44,55,33,22,45,8,2,23,1,4};
+    int N = 10, m1, m2, i;
+    printf("Array Elements are -- \n\n");
+    for(i=0 ; i&lt;N ; i++){
+        printf("%d ", arr[i]);
+    }
+    printf("\n\n First and Second Max Elements are -- \n\n");
+    m1 = m2 = 0;
+    for(i=0 ; i&lt;N ; i++){
+        if(arr[i]&gt;m1){
+            m2=m1;
+            m1=arr[i];
+        }
+        else if(arr[i] &gt; m2 &amp;&amp; arr[i] &lt; m1){
+            m2 = arr[i];
+        }
+    }
+    printf("First Max -- %d\n\n",m1);
+    printf("Second Max -- %d\n\n",m2);
+}</pre>
+    <h2>Output</h2>
+    <pre class="output">Array Elements are -- 
+
+44 55 33 22 45 8 2 23 1 4 
+
+ First and Second Max Elements are -- 
+
+First Max -- 55
+
+Second Max -- 45</pre>
+</body>
+</html>
